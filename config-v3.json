@@ -1,0 +1,24 @@
+{
+  "client": {
+    "apiEndpoint": "api/claude"
+  },
+  "server": {
+    "anthropicApiUrl": "https://api.anthropic.com/v1/messages",
+    "anthropicVersion": "2023-06-01",
+    "models": {
+      "quick": "claude-haiku-5-5",
+      "default": "claude-sonnet-5-5",
+      "complex": "claude-opus-5-5"
+    },
+    "maxTokens": {
+      "quick": 2000,
+      "default": 6000,
+      "complex": 8000
+    },
+    "allowedOrigins": [],
+    "rateLimitPerMinute": 40,
+    "maxImages": 6,
+    "maxImageBytes": 5000000,
+    "maxPromptChars": 40000
+  }
+}
